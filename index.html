@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CityCare General Hospital - Outpatient services, specialist doctors, and online patient appointment booking.">
+  <title>CityCare Hospital | Patient Appointment Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>CityCare General Hospital</h1>
+        <p class="tagline">Compassionate Care, Modern Medicine</p>
+      </div>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#doctors">Our Doctors</a></li>
+          <li><a href="#appointment">Book Appointment</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <h2 id="hero-heading">Streamlined Patient Appointment Management</h2>
+        <p>Schedule consultations with board-certified specialists or access 24/7 outpatient diagnostics with zero waiting-room hassle.</p>
+        <a href="#appointment" class="btn btn-primary">Schedule an Appointment</a>
+      </div>
+    </section>
+
+   
+    <section id="services" class="section" aria-labelledby="services-heading">
+      <div class="container">
+        <h2 id="services-heading">Hospital Services</h2>
+        <p class="section-intro">Comprehensive medical departments equipped with advanced diagnostic facilities.</p>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3>Cardiology &amp; Heart Care</h3>
+            <p>Non-invasive cardiac imaging, ECG monitoring, and preventive heart health consultations.</p>
+          </article>
+
+          <article class="card">
+            <h3>Orthopedics &amp; Sports Medicine</h3>
+            <p>Joint replacement evaluation, fracture management, and physical rehabilitation programs.</p>
+          </article>
+
+          <article class="card">
+            <h3>Pediatrics &amp; Child Wellness</h3>
+            <p>Routine immunizations, developmental screenings, and acute pediatric care.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="doctors" class="section section-alt" aria-labelledby="doctors-heading">
+      <div class="container">
+        <h2 id="doctors-heading">Meet Our Specialists</h2>
+        <p class="section-intro">Experienced physicians dedicated to personalized patient care.</p>
+
+        <div class="card-grid">
+          <article class="card doctor-card">
+            <h3>Dr. Ananya Sharma, MD</h3>
+            <p class="specialty"><strong>Department:</strong> Cardiology</p>
+            <p><strong>Experience:</strong> 14 Years | <strong>Availability:</strong> Mon, Wed, Fri</p>
+          </article>
+
+          <article class="card doctor-card">
+            <h3>Dr. Rajesh Verma, MS</h3>
+            <p class="specialty"><strong>Department:</strong> Orthopedics</p>
+            <p><strong>Experience:</strong> 11 Years | <strong>Availability:</strong> Tue, Thu, Sat</p>
+          </article>
+
+          <article class="card doctor-card">
+            <h3>Dr. Meera Nair, DCH</h3>
+            <p class="specialty"><strong>Department:</strong> Pediatrics</p>
+            <p><strong>Experience:</strong> 9 Years | <strong>Availability:</strong> Mon – Sat</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="appointment" class="section" aria-labelledby="appointment-heading">
+      <div class="container form-wrapper">
+        <h2 id="appointment-heading">Book a Patient Appointment</h2>
+        <p id="form-instructions">Fields marked with <span aria-hidden="true">*</span><span class="sr-only">an asterisk</span> are required.</p>
+
+        <form action="#" method="post" aria-describedby="form-instructions">
+          <fieldset>
+            <legend>Patient Personal Details</legend>
+
+            <div class="form-group">
+              <label for="patient-name">Full Name <span aria-hidden="true">*</span></label>
+              <input 
+                type="text" 
+                id="patient-name" 
+                name="patient_name" 
+                required 
+                autocomplete="name"
+                placeholder="e.g., Y Chumika Reddy">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="patient-email">Email Address <span aria-hidden="true">*</span></label>
+                <input 
+                  type="email" 
+                  id="patient-email" 
+                  name="patient_email" 
+                  required 
+                  autocomplete="email"
+                  placeholder="patient@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="patient-phone">Phone Number <span aria-hidden="true">*</span></label>
+                <input 
+                  type="tel" 
+                  id="patient-phone" 
+                  name="patient_phone" 
+                  required 
+                  autocomplete="tel"
+                  pattern="[0-9]{10}"
+                  aria-describedby="phone-hint"
+                  placeholder="9876543210">
+                <small id="phone-hint" class="hint">Enter a 10-digit mobile number without spaces.</small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="patient-dob">Date of Birth <span aria-hidden="true">*</span></label>
+              <input type="date" id="patient-dob" name="patient_dob" required autocomplete="bday">
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Consultation Preferences</legend>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="department">Select Department <span aria-hidden="true">*</span></label>
+                <select id="department" name="department" required>
+                  <option value="">-- Choose a Department --</option>
+                  <option value="cardiology">Cardiology</option>
+                  <option value="orthopedics">Orthopedics</option>
+                  <option value="pediatrics">Pediatrics</option>
+                  <option value="general">General Medicine</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="preferred-doctor">Preferred Doctor</label>
+                <select id="preferred-doctor" name="preferred_doctor">
+                  <option value="any">First Available Specialist</option>
+                  <option value="dr-sharma">Dr. Ananya Sharma (Cardiology)</option>
+                  <option value="dr-verma">Dr. Rajesh Verma (Orthopedics)</option>
+                  <option value="dr-nair">Dr. Meera Nair (Pediatrics)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="appt-date">Preferred Date <span aria-hidden="true">*</span></label>
+                <input type="date" id="appt-date" name="appt_date" required>
+              </div>
+
+              <div class="form-group">
+                <label for="appt-time">Preferred Time Slot <span aria-hidden="true">*</span></label>
+                <input type="time" id="appt-time" name="appt_time" min="09:00" max="18:00" required>
+              </div>
+            </div>
+
+            
+            <div class="form-group" role="radiogroup" aria-labelledby="visit-type-label">
+              <span id="visit-type-label" class="group-label">Consultation Mode <span aria-hidden="true">*</span></span>
+              <div class="radio-group">
+                <label class="radio-option" for="mode-inperson">
+                  <input type="radio" id="mode-inperson" name="visit_mode" value="in-person" checked required>
+                  In-Person Hospital Visit
+                </label>
+                <label class="radio-option" for="mode-tele">
+                  <input type="radio" id="mode-tele" name="visit_mode" value="teleconsultation">
+                  Video Teleconsultation
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="symptoms">Reason for Visit / Symptoms</label>
+              <textarea 
+                id="symptoms" 
+                name="symptoms" 
+                rows="4" 
+                placeholder="Briefly describe your symptoms or reason for consultation..."></textarea>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn btn-primary btn-submit">Confirm Appointment</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <address>
+        <strong>CityCare General Hospital</strong><br>
+        120 Health Avenue, Medical District<br>
+        Emergency Helpline: <a href="tel:+911800123456">1800-123-456</a> |
+        Email: <a href="mailto:appointments@citycarehospital.org">appointments@citycarehospital.org</a>
+      </address>
+      <p>&copy; 2026 CityCare General Hospital. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
